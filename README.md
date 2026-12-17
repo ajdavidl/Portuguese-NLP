@@ -292,6 +292,7 @@ List of resources and tools developed with focus on Portuguese.
 - [pyspellchecker](https://github.com/barrust/pyspellchecker) - Multilingual Spell Checking.
 - [RBAMR](https://github.com/rafaelanchieta/rbamr) - A Rule-Based AMR Parser for Portuguese.
 - [Verbecc](https://github.com/bretttolbert/verbecc) - Complete Conjugation of any Verb using Machine Learning for French, Spanish, Portuguese, Italian and Romanian.
+- [yoio](https://github.com/bitchballout/yoio-bot) - Brazilian rule-based Android chatbot for Portuguese with no AI/LLM: slang normalization, a 261,956-word Portuguese dictionary, OpenNLP POS tagging and Markov/word-block reply mounting.
 
 ## Other lists
 
